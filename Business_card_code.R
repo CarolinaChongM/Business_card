@@ -14,7 +14,7 @@
 
   v <- qr_vcard(
     given = "Carolina",
-    family = "Chong Montenegro",
+    family = "Chong-Montenegro",
     address = c(#`street_nr` = "The Smithsonian Tropical Research Institute", 
                 `city` = "Panama City", 
                 #`region` = "Panama", 
