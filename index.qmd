@@ -1,6 +1,6 @@
 ---
-title: "Title Fist_Name Surname"
-subtitle: "Affiliation_here"
+title: "Dr Carolina Chong Montenegro"
+subtitle: "Smithsonian Tropical Resarch Institute"
 format: html
 editor: visual
 title-block-banner: true

@@ -13,25 +13,25 @@
 # QR Code -----------------------------------------------------------
 
   v <- qr_vcard(
-    given = "First_Name",
-    family = "Surname",
-    address = c(`street_nr` = "Group_name, Uni_name", 
-                `city` = "xx Uni_road, City", 
-                `region` = "State", 
-                `postal_code` = "xxxx",
-                `country` = "Australia"),
-    email = "yyy@xxx.edu.au",
-    telephone = "xxxxxxxxxxx",
-    organisation = "Uni_name",
-    job_title = "Title_here",
-    url = "https://www.xxxx",
-    gender = "Gender_here",
-    middle = "Initial_here",
-    prefix = "Title_here"
+    given = "Carolina",
+    family = "Chong Montenegro",
+    address = c(#`street_nr` = "The Smithsonian Tropical Research Institute", 
+                `city` = "Panama City", 
+                #`region` = "Panama", 
+                #`postal_code` = "xxxx",
+                `country` = "Panama"),
+    email = "chongc3@si.edu",
+    telephone = "+61474343216",
+    organisation = "The Smithsonian Tropical Research Institute",
+    job_title = "Postdoctoral Research Fellow",
+    url = "https://carolinachongm.github.io/",
+    #gender = "Gender_here",
+    #middle = "Initial_here",
+    prefix = "Dr"
   )
   v
   plot(v)
-  png("logo.png")
-  file.rename("logo.png", "Business_card.png")
+  png("cropped-logo-stri.png")
+  file.rename("cropped-logo-stri.png", "Business_card.png")
 
 
